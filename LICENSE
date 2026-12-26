@@ -1,0 +1,11 @@
+MIT License
+
+Copyright (c) 2026 GeekerwanLab
+
+This license applies strictly to this repository's manifest (`manifest.json`),
+documentation, and mirroring scripts (`scripts/`).
+
+The third-party source archives and build toolchains referenced in
+`manifest.json` and mirrored in GitHub Releases are **not** covered by this
+MIT License; each mirrored archive remains subject to its own upstream
+license.

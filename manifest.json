@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "description": "Verified read-only third-party source archives and build toolchains for GLaDiOS. Tarballs are published as GitHub Release assets, never committed to git.",
+  "excluded_proprietary": [
+    "Apple libmetalirconverter.dylib (Proprietary Apple software; omitted from Git repositories and developer build-input templates, and distributed only inside end-user application releases solely for shader conversion under Apple MSC Agreement §2.B)",
+    "Apple Xcode / iOS SDK",
+    "Microsoft VC++ Redistributable binaries"
+  ],
+  "archives": [
+    {
+      "id": "kk-cmake",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/99/3b/6ed408a99709808df4014bead522e075f0e8d1100e6d886eb5bc30fee04e/cmake-3.31.10-py3-none-macosx_10_10_universal2.whl",
+      "sha256": "ad697643a00d9ba85179590a383c4f7401169b55ebf4b8b2938daf28c6bdeb6d"
+    },
+    {
+      "id": "kk-llvm",
+      "category": "third-party-source",
+      "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-22.1.8/llvm-project-22.1.8.src.tar.xz",
+      "sha256": "922f1817a0df7b1489272d18134ee0087a8b068828f87ac63b9861b1a9965888"
+    },
+    {
+      "id": "kk-mako",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/6d/a0/053d6af3e8f871e0073b4a36732d9e65be77a72e5434c31b94f6af78a6bb/mako-1.4.3-py3-none-any.whl",
+      "sha256": "723296007c870bfd6b3f0c3230dba7198096e5269297ebf5e4eff9e7ffa39d4f"
+    },
+    {
+      "id": "kk-markupsafe",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/a2/f0/d6613774d86fbf6d145751d43c59875e47a6f9f17daee0aef173bd36d90e/markupsafe-3.0.4-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "0930db9bdc62d22944e10b066448bb65dc9abe9112880c7cab8da54db4284d5f"
+    },
+    {
+      "id": "kk-meson",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/9c/07/b48592d325cb86682829f05216e4efb2dc881762b8f1bafb48b57442307a/meson-1.9.1-py3-none-any.whl",
+      "sha256": "f824ab770c041a202f532f69e114c971918ed2daff7ea56583d80642564598d0"
+    },
+    {
+      "id": "kk-ninja",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/b5/b8/90a9518f2264637084d6199bc20c2f3fb97fefc4c474d277720150c3bd6d/ninja-1.13.2-py3-none-macosx_10_9_universal2.whl",
+      "sha256": "fd82e26c0706ad4ab88e5fdd26f3fab0a987a90f810160f6c322e752c6af298b"
+    },
+    {
+      "id": "kk-packaging",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+    },
+    {
+      "id": "kk-pkgconf",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.11.tar.xz",
+      "sha256": "d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4"
+    },
+    {
+      "id": "kk-ply",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/a3/58/35da89ee790598a0700ea49b2a66594140f44dec458c07e8e3d4979137fc/ply-3.11-py2.py3-none-any.whl",
+      "sha256": "096f9b8350b65ebd2fd1346b12452efe5b9607f7482813ffca50c22722a807ce"
+    },
+    {
+      "id": "kk-python",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "sha256": "608715a9847420a9928bdf8d2fb8138b85fdd688880a5f957c25513160597255"
+    },
+    {
+      "id": "kk-pyyaml",
+      "category": "kosmickrisp-toolchain",
+      "url": "https://files.pythonhosted.org/packages/b1/7a/7f92e1d4288a0b20e2657a2438b3d1df8a07bc3c65dc16eed469a0e7bf7e/pyyaml-6.0.5-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "33484b3c959ab405a3b120f664b0d8eb6aeae302b4e3fe3eab0e558d9eac7b5c"
+    },
+    {
+      "id": "khronos-spirv-headers-496543121c",
+      "category": "third-party-source",
+      "url": "https://github.com/KhronosGroup/SPIRV-Headers/archive/496543121ce6419f23d6fa5d7194ba66c36212d2.tar.gz",
+      "commit": "496543121ce6419f23d6fa5d7194ba66c36212d2",
+      "filename": "SPIRV-Headers-496543121c.tar.gz",
+      "sha256": "a9bb9c48713245eacf97cc539b6f1d45405a92d8813f8b82e635f0a085ee9898"
+    },
+    {
+      "id": "khronos-spirv-headers-cb42dec383",
+      "category": "third-party-source",
+      "url": "https://github.com/KhronosGroup/SPIRV-Headers/archive/cb42dec3830d3ac67fa449ecdc0c0f73d5e74498.tar.gz",
+      "commit": "cb42dec3830d3ac67fa449ecdc0c0f73d5e74498",
+      "filename": "SPIRV-Headers-cb42dec383.tar.gz",
+      "sha256": "117010e525fe36b1ce006e0e58a6e0a3b415aabc9179d912b92737f41f3f994f"
+    },
+    {
+      "id": "khronos-spirv-llvm-translator-a2c6155836",
+      "category": "third-party-source",
+      "url": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/a2c6155836cfb24e4d6a3fe704fb60122422e5b4.tar.gz",
+      "commit": "a2c6155836cfb24e4d6a3fe704fb60122422e5b4",
+      "filename": "SPIRV-LLVM-Translator-a2c6155836.tar.gz",
+      "sha256": "6ad43809ee24a1ada3865020f16b448a56042bbadcbd58218b5ca27d843b7813"
+    },
+    {
+      "id": "khronos-spirv-tools-ef96ed763b",
+      "category": "third-party-source",
+      "url": "https://github.com/KhronosGroup/SPIRV-Tools/archive/ef96ed763b43b59b33b31b362f09a02b729fa1c9.tar.gz",
+      "commit": "ef96ed763b43b59b33b31b362f09a02b729fa1c9",
+      "filename": "SPIRV-Tools-ef96ed763b.tar.gz",
+      "sha256": "82c62146083fd558735a3171cf97cfc47903ca7d368482e87f94bd44883c0f00"
+    },
+    {
+      "id": "mono-gc.tar.gz",
+      "category": "third-party-source",
+      "filename": "gc.tar.gz",
+      "url": "https://codeload.github.com/Unity-Technologies/bdwgc/tar.gz/adbb5d9f63daa742274e67a9c95db3c91d39b1f3",
+      "sha256": "49a0af83c25f936e9bc5039538f850dba38c528b5bf0316d9508828fdd78955f"
+    },
+    {
+      "id": "mono-atomic.tar.gz",
+      "category": "third-party-source",
+      "filename": "atomic.tar.gz",
+      "url": "https://codeload.github.com/Unity-Technologies/libatomic_ops/tar.gz/7e44a3b8dcf457207d6394e4e52e327189155e4f",
+      "sha256": "254663acf34e96ee536150aaf400b81ccfe714cafb348ac53f4fbd481f024dc4"
+    },
+    {
+      "id": "mono-m4-1.4.21.tar.xz",
+      "category": "maclab-toolchain",
+      "filename": "m4-1.4.21.tar.xz",
+      "url": "https://ftpmirror.gnu.org/m4/m4-1.4.21.tar.xz",
+      "sha256": "f25c6ab51548a73a75558742fb031e0625d6485fe5f9155949d6486a2408ab66"
+    },
+    {
+      "id": "mono-autoconf-2.73.tar.gz",
+      "category": "maclab-toolchain",
+      "filename": "autoconf-2.73.tar.gz",
+      "url": "https://ftpmirror.gnu.org/autoconf/autoconf-2.73.tar.gz",
+      "sha256": "259ddfa3bddc799cfb81489cc0f17dfdf1bd6d1505dda53c0f45ff60d6a4f9a7"
+    },
+    {
+      "id": "mono-automake-1.20.tar.xz",
+      "category": "maclab-toolchain",
+      "filename": "automake-1.20.tar.xz",
+      "url": "https://ftpmirror.gnu.org/automake/automake-1.20.tar.xz",
+      "sha256": "f6f34dad4cbe395715762b0710f7c511e39bd5cf777e6b95818ccbecf7714248"
+    },
+    {
+      "id": "mono-libtool-2.6.2.tar.xz",
+      "category": "maclab-toolchain",
+      "filename": "libtool-2.6.2.tar.xz",
+      "url": "https://ftpmirror.gnu.org/libtool/libtool-2.6.2.tar.xz",
+      "sha256": "2ef1067c16c97db930fd740cc9bc3d3ba9a583804ae5ac42cc3e8719e49e191e"
+    },
+    {
+      "id": "mono-corert-11136ad.tar.gz",
+      "category": "third-party-source",
+      "filename": "corert-11136ad.tar.gz",
+      "url": "https://codeload.github.com/mono/corert/tar.gz/11136ad55767485063226be08cfbd32ed574ca43",
+      "sha256": "c54fa79ac16186ea84cbaef25e210d9b82517f8192ece4f76cca69034b4d5fce"
+    },
+    {
+      "id": "mono-dotnet-sdk-10.0.405-osx-arm64.tar.gz",
+      "category": "maclab-toolchain",
+      "filename": "dotnet-sdk-10.0.405-osx-arm64.tar.gz",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-osx-arm64.tar.gz",
+      "sha256": "e9a9245d260d7d1b988906d5758749454d2b1448fd3cabee219cf753eedcec32"
+    },
+    {
+      "id": "mono-mono.cecil.0.11.6.nupkg",
+      "category": "maclab-toolchain",
+      "filename": "mono.cecil.0.11.6.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/mono.cecil/0.11.6/mono.cecil.0.11.6.nupkg",
+      "sha256": "d2a23832aaa948ba9a01acc42b5726e34c5f995958f1b30d45c0e7c70b3a72d5"
+    },
+    {
+      "id": "mono-ilasm-osx-arm64.11.0.1.nupkg",
+      "category": "maclab-toolchain",
+      "filename": "ilasm-osx-arm64.11.0.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/runtime.osx-arm64.microsoft.netcore.ilasm/11.0.1/runtime.osx-arm64.microsoft.netcore.ilasm.11.0.1.nupkg",
+      "sha256": "c86d97e5ab0597e4d4c90375d89a4f9a541123bc5a6fbe0b5e7564428f34c275"
+    },
+    {
+      "id": "maclab-Microsoft.NETCore.App.Runtime.ios-arm64.11.0.1.nupkg",
+      "category": "maclab-toolchain",
+      "filename": "Microsoft.NETCore.App.Runtime.ios-arm64.11.0.1.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.runtime.ios-arm64/11.0.1/microsoft.netcore.app.runtime.ios-arm64.11.0.1.nupkg",
+      "sha256": "7e45aa050a74592c046d7deca3c39b9146847d96b101c4f4c649ecec82bfe914"
+    },
+    {
+      "id": "maclab-curl-8.14.1.tar.xz",
+      "category": "third-party-source",
+      "filename": "curl-8.14.1.tar.xz",
+      "url": "https://curl.se/download/curl-8.14.1.tar.xz",
+      "sha256": "f4619a1e2474c4bbfedc88a7c2191209c8334b48fa1f4e53fd584cc12e9120dd"
+    },
+    {
+      "id": "toolchain-llvm-mingw",
+      "category": "windows-toolchain",
+      "filename": "llvm-mingw-20260421-ucrt-macos-universal.tar.xz",
+      "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20260421/llvm-mingw-20260421-ucrt-macos-universal.tar.xz",
+      "license": "ISC / Apache-2.0-with-LLVM-exception",
+      "sha256": "bd85a3975723815cef28dbbd2ca2cb0c926f6b348a12a0453f39f7af273cb3f7"
+    },
+    {
+      "id": "toolchain-bison",
+      "category": "build-toolchain",
+      "filename": "bison-3.8.2.tar.xz",
+      "url": "https://ftp.gnu.org/gnu/bison/bison-3.8.2.tar.xz",
+      "license": "GPL-3.0-or-later",
+      "sha256": "9bba0214ccf7f1079c5d59210045227bcf619519840ebfa80cd3849cff5a5bf2"
+    }
+  ]
+}
